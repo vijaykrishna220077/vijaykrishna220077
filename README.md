@@ -19,5 +19,5 @@ Experienced professional dedicated to engineering robust, scalable web architect
 ### Professional Engagement
 I am open to discussions regarding technical consultations, open-source initiatives, and collaborative architectural projects.
 
-* **Professional Network:** [LinkedIn](Your-LinkedIn-URL)
-* **Correspondence:** [your.email@example.com](mailto:your.email@example.com)
+* **Professional Network:** [LinkedIn](https://www.linkedin.com/in/vijay-krishna-524b10383/)
+* **Correspondence:** [vijaykrishnamathesh@gmail.com]
