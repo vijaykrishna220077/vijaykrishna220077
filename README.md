@@ -11,7 +11,7 @@ vijay@github ~ % whoami
 ```
 ```yaml
 User:        Vijay Krishna
-Role:        CSE Undergrad (2027 → 2029) @ Sri Krishna College of Engg & Tech
+Role:        CSE Undergrad (2026 → 2029) @ Sri Krishna College of Engg & Tech
 Base:        Salem, Tamil Nadu, India
 Focus:       Full-stack web apps + AI-integrated systems
 Currently:   Building for hackathons, applying to SWE internships
